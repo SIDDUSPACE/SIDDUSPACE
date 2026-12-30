@@ -1,106 +1,237 @@
-![Siddarth S — Embedded Systems and Firmware](https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C7C8A,100:00C2FF&height=190&section=header&text=SIDDARTH%20S&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Embedded%20Systems%20%7C%20Firmware%20%7C%20Embedded%20Linux&descAlignY=58&descSize=17)
+<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-SIDDUSPACE-181717?style=for-the-badge&logo=github)](https://github.com/SIDDUSPACE) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/siddarth-embedded/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siddarth.engineer@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0B7285?style=for-the-badge&logo=vercel&logoColor=white)](https://siddarth-portfolio-five.vercel.app/)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:070B18,45:102A43,100:00B4D8&text=SIDDARTH%20S&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=EMBEDDED%20SYSTEMS%20%7C%20FIRMWARE%20DEVELOPMENT&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Siddarth S — Embedded Systems and Firmware" />
 
-![Profile views](https://komarev.com/ghpvc/?username=SIDDUSPACE&style=flat&color=0B7285&label=PROFILE+VIEWS)
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=900&color=00B4D8&center=true&vCenter=true&width=720&lines=Embedded+Systems+%26+Firmware+Developer;C+%7C+ESP32+%7C+STM32+%7C+ARM+Cortex-M;Embedded+Linux+%7C+Debugging+%7C+RTOS;Building+reliable+hardware-software+systems" alt="Animated engineering headline" />
+</a>
 
-# 👋 About Me
+<br/>
 
-I'm **Siddarth S**, an Electronics and Communication Engineering graduate (2026) focused on **embedded systems, firmware development and Embedded Linux**.
+<a href="https://github.com/SIDDUSPACE"><img src="https://img.shields.io/badge/GitHub-SIDDUSPACE-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/siddarth-embedded/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:siddarth.engineer@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://siddarth-portfolio-five.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-0B7285?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 
-I enjoy understanding how software interacts with hardware — from microcontroller peripherals and communication protocols to firmware debugging, boot flows and Linux-based development environments.
+<br/><br/>
 
-- 🔧 Building and experimenting with **C/C++ firmware** for microcontroller platforms.
-- ⚙️ Exploring **ARM Cortex-M, ESP32, STM32 and real-time embedded concepts**.
-- 🐧 Learning Embedded Linux workflows with **QEMU, Buildroot and Yocto**.
-- 📡 Working with interfaces and protocols such as **UART, SPI, I²C, BLE and Wi-Fi**.
-- 🧪 Practising debugging and validation with tools such as **GDB and Renode**.
-- 🎯 Interested in early-career opportunities in **Embedded Software, Firmware and Embedded Linux**.
+<img src="https://komarev.com/ghpvc/?username=SIDDUSPACE&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS" alt="Profile views"/>
 
-------------------------------------------------------------------------
+</div>
 
-# 🧰 Technology Stack
+---
 
-### Programming
+## `01` / Profile
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+<table>
+<tr>
+<td width="58%" valign="top">
 
-### Embedded Platforms & Systems
+### Hi, I'm Siddarth 👋
 
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white) ![ARM](https://img.shields.io/badge/ARM_Cortex--M-0091BD?style=for-the-badge&logo=arm&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2C8EBB?style=for-the-badge)
+Electronics and Communication Engineering graduate (2026), focused on **embedded software, firmware development and Embedded Linux**.
 
-### Tools & Development
+I like working close to the hardware: understanding peripherals, writing C, debugging firmware behaviour and exploring how embedded systems boot, communicate and recover from faults.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![GDB](https://img.shields.io/badge/GDB-Debugging-333333?style=for-the-badge) ![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=for-the-badge) ![Renode](https://img.shields.io/badge/Renode-Simulation-5B6ABF?style=for-the-badge)
+- ⚙️ Microcontroller firmware and embedded C
+- 🧠 ARM Cortex-M, ESP32 and STM32 platforms
+- 🔌 Peripheral interfaces and device communication
+- 🐧 Linux system programming and embedded environments
+- 🧪 Debugging, simulation and firmware validation
 
-**Interfaces & connectivity:** UART · SPI · I²C · CAN fundamentals · BLE · Wi-Fi · MQTT
+</td>
+<td width="42%" valign="top">
 
-------------------------------------------------------------------------
+### Current direction
 
-# 🚀 Featured Projects
+<img src="https://img.shields.io/badge/FOCUS-Embedded%20Firmware-0891B2?style=flat-square" alt="Focus"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/PLATFORM-ARM%20%7C%20ESP32%20%7C%20STM32-334155?style=flat-square" alt="Platforms"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/INTEREST-Embedded%20Linux%20%26%20RTOS-0F766E?style=flat-square" alt="Interests"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/OPEN%20TO-Early--career%20engineering%20roles-1D4ED8?style=flat-square" alt="Opportunities"/>
 
-| Project                                                                                                         | What it demonstrates                                                                     |
-|-----------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
-| [🧯 Firmware Crash Analyzer](https://github.com/SIDDUSPACE/firmware-crash-analyzer)                             | ARM Cortex-M fault context capture and post-mortem firmware debugging with GDB/Renode.   |
-| [🔄 Dual-Slot OTA Bootloader](https://github.com/SIDDUSPACE/dual-slot-ota-bootloader)                           | A/B firmware update flow, validation and rollback experiments.                           |
-| [🔐 ESP32 Secure OTA](https://github.com/SIDDUSPACE/esp32-secure-ota)                                           | ESP32 firmware-update experiments involving integrity checks and anti-rollback concepts. |
-| [📡 BLE Indoor Positioning](https://github.com/SIDDUSPACE/BLE-Indoor-Positioning-ESP32)                         | ESP32-based zone localization using BLE RSSI, signal smoothing and Kalman filtering.     |
-| [🛡️ Secure IoT Firmware & Device Authentication](https://github.com/SIDDUSPACE/Secure-IoT-Firmware-Device-Auth) | IoT firmware security and device-authentication experiments.                             |
-| [🐚 Mini Shell](https://github.com/SIDDUSPACE/minishell)                                                        | Linux systems programming and process-level operations.                                  |
+</td>
+</tr>
+</table>
 
-➡️ **[Explore all repositories](https://github.com/SIDDUSPACE?tab=repositories)**
+---
 
-------------------------------------------------------------------------
+## `02` / Technology universe
 
-# 📊 GitHub at a Glance
+<div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SIDDUSPACE&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true)
+### Languages
+<img src="https://skillicons.dev/icons?i=c,cpp,python,bash&theme=dark" alt="C, C++, Python and Bash icons" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SIDDUSPACE&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+### Embedded platforms & operating systems
+<img src="https://skillicons.dev/icons?i=arduino,linux,raspberrypi&theme=dark" alt="Arduino, Linux and Raspberry Pi icons" />
+<br/>
+<img src="https://cdn.simpleicons.org/espressif/E7352C" height="52" alt="Espressif icon"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/stmicroelectronics/03234B" height="52" alt="STMicroelectronics icon"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/freertos/00A9CE" height="52" alt="FreeRTOS icon"/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=SIDDUSPACE&theme=tokyonight&hide_border=true)
+### Developer tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,cmake,docker&theme=dark" alt="Git, GitHub, VS Code, CMake and Docker icons" />
 
-------------------------------------------------------------------------
+</div>
 
-# 📈 Contribution Activity
+<table>
+<tr>
+<td width="33%" valign="top">
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=SIDDUSPACE&theme=tokyo-night&hide_border=true&area=true)
+**🔌 Interfaces**
 
-------------------------------------------------------------------------
+- UART
+- SPI
+- I²C
+- CAN fundamentals
+- BLE
+- Wi-Fi
+- MQTT
 
-# 🎓 Education
+</td>
+<td width="33%" valign="top">
 
-**B.E. — Electronics and Communication Engineering (ECE)**  
+**⚡ Firmware & systems**
+
+- Embedded C
+- Bare-metal concepts
+- RTOS concepts
+- Bootloader concepts
+- Linux system programming
+- Device communication
+
+</td>
+<td width="33%" valign="top">
+
+**🧰 Debug & validation**
+
+- GDB
+- QEMU
+- Renode
+- Serial debugging
+- Hardware bring-up
+- Test and troubleshooting
+
+</td>
+</tr>
+</table>
+
+---
+
+## `03` / Selected engineering work
+
+<div align="center">
+
+<a href="https://github.com/SIDDUSPACE/BLE-Indoor-Positioning-ESP32">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDDUSPACE&repo=BLE-Indoor-Positioning-ESP32&theme=tokyonight&hide_border=true&bg_color=0B1220" alt="BLE Indoor Positioning ESP32 repository card"/>
+</a>
+<a href="https://github.com/SIDDUSPACE/minishell">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDDUSPACE&repo=minishell&theme=tokyonight&hide_border=true&bg_color=0B1220" alt="Mini shell repository card"/>
+</a>
+
+</div>
+
+### 📡 BLE Indoor Localization — ESP32
+
+**Focus:** BLE scanning · RSSI processing · Kalman filtering · zone-based positioning
+
+- Developed an ESP32-based indoor localization prototype using BLE beacon signal strength.
+- Explored RSSI averaging and Kalman filtering to reduce measurement variation.
+- Implemented zone-based navigation logic and evaluated beacon separation in a small indoor test area.
+
+[View source code →](https://github.com/SIDDUSPACE/BLE-Indoor-Positioning-ESP32)
+
+### 🐚 Mini Shell — Linux Systems Programming
+
+**Focus:** C · Linux · processes · command-line behaviour
+
+- A systems-programming project focused on understanding shell implementation and process behaviour.
+- Use the repository README for supported features, build instructions and implementation details.
+
+[View source code →](https://github.com/SIDDUSPACE/minishell)
+
+> Add more project cards here only when the repository name, implementation and documentation are ready to be shown publicly. Avoid placeholder repository links or unverified performance claims.
+
+---
+
+## `04` / GitHub analytics
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=SIDDUSPACE&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&icon_color=22D3EE&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SIDDUSPACE&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&langs_count=8" alt="Most used languages"/>
+
+<br/>
+
+<img width="82%" src="https://streak-stats.demolab.com?user=SIDDUSPACE&hide_border=true&background=0B1220&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak"/>
+
+<br/>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=SIDDUSPACE&bg_color=0B1220&color=CBD5E1&line=22D3EE&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+
+</div>
+
+---
+
+## `05` / Learning roadmap
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🟢 Building foundations
+
+- Embedded C and memory concepts
+- ARM Cortex-M architecture
+- GPIO, timers and serial interfaces
+- Firmware debugging fundamentals
+- Linux command line and system calls
+
+</td>
+<td width="50%" valign="top">
+
+### 🔵 Developing further
+
+- FreeRTOS task and synchronization concepts
+- Embedded Linux build systems
+- Device tree and driver fundamentals
+- Firmware update and boot mechanisms
+- Automated build and test workflows
+
+</td>
+</tr>
+</table>
+
+---
+
+## `06` / Education
+
+**B.E. — Electronics and Communication Engineering**  
 Chennai Institute of Technology · 2026
 
-**Diploma — Electrical and Electronics Engineering (EEE)**
+**Diploma — Electrical and Electronics Engineering**
 
-------------------------------------------------------------------------
+---
 
-# 📚 Current Learning Focus
+## `07` / Let's connect
 
-| Area             | Topics                                                    |
-|------------------|-----------------------------------------------------------|
-| Embedded C       | Pointers, memory, bitwise operations, data structures     |
-| Microcontrollers | ARM Cortex-M, STM32, ESP32, peripherals                   |
-| RTOS             | Tasks, scheduling, queues, semaphores and synchronization |
-| Embedded Linux   | Linux system programming, QEMU, Buildroot, Yocto          |
-| Debugging        | GDB, fault analysis, logs and simulation                  |
-| Connectivity     | UART, SPI, I²C, BLE, Wi-Fi and MQTT                       |
+<div align="center">
 
-------------------------------------------------------------------------
+<a href="https://www.linkedin.com/in/siddarth-embedded/"><img src="https://img.shields.io/badge/LinkedIn-Siddarth%20S-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn profile"/></a>
+<a href="mailto:siddarth.engineer@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail" alt="Email"/></a>
+<a href="https://siddarth-portfolio-five.vercel.app/"><img src="https://img.shields.io/badge/Website-Portfolio-0F766E?style=for-the-badge&logo=vercel" alt="Portfolio website"/></a>
 
-# 🤝 Connect With Me
+<br/><br/>
 
-I'm interested in connecting with embedded engineers, firmware developers and engineering teams working on real-world hardware-software products.
+**I’m interested in embedded firmware, embedded software and systems engineering opportunities.**
 
-- **LinkedIn:** [Siddarth S](https://www.linkedin.com/in/siddarth-embedded/)
-- **Email:** [<siddarth.engineer@gmail.com>](mailto:siddarth.engineer@gmail.com)
-- **Portfolio:** [siddarth-portfolio-five.vercel.app](https://siddarth-portfolio-five.vercel.app/)
-- **GitHub:** [@SIDDUSPACE](https://github.com/SIDDUSPACE)
+*Build carefully. Debug methodically. Learn continuously.*
 
-------------------------------------------------------------------------
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,55:102A43,100:070B18&height=110&section=footer" width="100%" alt="Footer"/>
 
-**⚡ Learn by building. Debug by understanding. Improve by testing.**
-
-*Thanks for visiting my GitHub profile.*
+</div>
