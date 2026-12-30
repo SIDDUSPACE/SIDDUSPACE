@@ -22,7 +22,9 @@ Before committing:
       </p>
     </td>
     <td width="54%" valign="middle">
-      <img src="assets/esp32-hero.png" alt="Exploded technical illustration of an ESP32 development board" width="100%" />
+      <img src="./assets/esp32-hero-crop.png"
+     alt="ESP32 electronics engineering illustration"
+     width="100%" />
     </td>
   </tr>
 </table>
