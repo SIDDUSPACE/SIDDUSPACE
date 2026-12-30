@@ -1,506 +1,203 @@
-<div align="center">
+::: {align="center"}
+`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C7C8A,100:00C2FF&height=190&section=header&text=SIDDARTH%20S&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Embedded%20Systems%20%7C%20Firmware%20%7C%20Embedded%20Linux&descAlignY=58&descSize=17" width="100%" alt="Siddarth S — Embedded Systems and Firmware" />`{=html}
 
-# ⚡ SIDDARTH S
+`<a href="https://github.com/SIDDUSPACE">`{=html}
+`<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00C2FF&center=true&vCenter=true&width=700&lines=Embedded+Systems+%26+Firmware;C+%7C+ESP32+%7C+STM32+%7C+ARM+Cortex-M;Embedded+Linux+%7C+QEMU+%7C+Renode;Building+and+debugging+hardware-software+systems" alt="Typing introduction" />`{=html}
+`</a>`{=html}
 
-### Embedded Firmware Engineer | Firmware Architecture Designer | Real-Time Systems Developer
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Courier+Prime&size=32&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=1000&height=100&lines=Embedded+Firmware+Engineer;Real-Time+Systems+Developer;Hardware-Software+Integration;Firmware+Architecture+Designer)](https://github.com/SIDDUSPACE)
-
-</div>
-
----
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-SIDDUSPACE-00C2FF?style=flat-square&logo=github&logoColor=white&labelColor=0B0F19)](https://github.com/SIDDUSPACE)
-[![Email](https://img.shields.io/badge/Email-Contact-64FFDA?style=flat-square&logo=gmail&logoColor=white&labelColor=0B0F19)](mailto:siddarth.engineer@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Siddarth%20S-00C2FF?style=flat-square&logo=linkedin&logoColor=white&labelColor=0B0F19)](https://www.linkedin.com/in/siddarth-embedded/)
-
-</div>
-
----
-
-## 🎯 Professional Summary
-
-<div align="center">
-
+```{=html}
+<p>
 ```
-┌──────────────────────────────────────────────────────┐
-│     EMBEDDED SYSTEMS ENGINEER & FIRMWARE ARCHITECT   │
-├──────────────────────────────────────────────────────┤
-│                                                      │
-│  🔧 Specialization: Firmware Architecture Design     │
-│  ⚡ Focus: Real-Time Embedded Systems                │
-│  🖥️  Expertise: Bare-Metal C & ARM Cortex-M          │
-│  📡 Protocols: UART, SPI, I2C, BLE, CAN              │
-│  🔌 Hardware: PCB Design, Hardware Debugging         │
-│  🛠️  Tools: GDB, QEMU, Renode, KiCAD, Git            │
-│  📊 Experience: Hardware Validation & Optimization   │
-│                                                      │
-│  B.E. Electronics & Communication Engineering        │
-│  Chennai Institute of Technology | 2026 Graduate     │
-│  CGPA: 7.75/10 | Two Internships @ Climate Groomers  │
-│                                                      │
-└──────────────────────────────────────────────────────┘
+`<a href="https://github.com/SIDDUSPACE">`{=html}`<img src="https://img.shields.io/badge/GitHub-SIDDUSPACE-181717?style=for-the-badge&logo=github" alt="GitHub"/>`{=html}`</a>`{=html}
+`<a href="https://www.linkedin.com/in/siddarth-s-embedded/">`{=html}`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>`{=html}`</a>`{=html}
+`<a href="mailto:siddarth.engineer@gmail.com">`{=html}`<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>`{=html}`</a>`{=html}
+`<a href="https://siddarth-portfolio-five.vercel.app/">`{=html}`<img src="https://img.shields.io/badge/Portfolio-Visit-0B7285?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>`{=html}`</a>`{=html}
+```{=html}
+</p>
 ```
-
-**Embedded firmware engineer with hands-on experience in firmware architecture, real-time systems optimization, and hardware-software integration. Demonstrated expertise in bare-metal development, IoT protocols, and production-grade firmware design. Seeking GET-level or early-career firmware engineering positions.**
-
-</div>
-
----
-
-## 💻 Technical Competencies
-
-### Programming Languages
-<div align="center">
-
-| ![C](https://img.shields.io/badge/C-Expert-00C2FF?style=flat-square&logo=c&logoColor=white&labelColor=0B0F19) | ![C++](https://img.shields.io/badge/C%2B%2B-Intermediate-64FFDA?style=flat-square&logo=cplusplus&logoColor=white&labelColor=0B0F19) | ![Python](https://img.shields.io/badge/Python-Intermediate-00C2FF?style=flat-square&logo=python&logoColor=white&labelColor=0B0F19) | ![Bash](https://img.shields.io/badge/Bash-Intermediate-64FFDA?style=flat-square&logo=gnubash&logoColor=white&labelColor=0B0F19) | ![ARM Assembly](https://img.shields.io/badge/ARM%20ASM-Proficient-00C2FF?style=flat-square&logo=arm&logoColor=white&labelColor=0B0F19) |
-|---|---|---|---|---|
-
-</div>
-
-### Microcontrollers & SoCs
-<div align="center">
-
-| ![STM32](https://img.shields.io/badge/STM32-Expert-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) | ![ESP32](https://img.shields.io/badge/ESP32-Advanced-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) | ![PIC18/16F877A](https://img.shields.io/badge/PIC18%2F16-Advanced-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) | ![Arduino](https://img.shields.io/badge/Arduino-Intermediate-64FFDA?style=flat-square&logo=arduino&logoColor=white&labelColor=0B0F19) | ![ARM Cortex-M](https://img.shields.io/badge/ARM%20Cortex--M-Expert-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) |
-|---|---|---|---|---|
-
-</div>
-
-### Communication Protocols
-<div align="center">
-
-| ![UART](https://img.shields.io/badge/UART-Expert-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) | ![SPI](https://img.shields.io/badge/SPI-Expert-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) | ![I2C](https://img.shields.io/badge/I2C-Expert-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) | ![BLE](https://img.shields.io/badge/BLE-Advanced-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) | ![CAN](https://img.shields.io/badge/CAN-Intermediate-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) | ![USB](https://img.shields.io/badge/USB-Intermediate-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) |
-|---|---|---|---|---|---|
-
-</div>
-
-### Firmware & Systems
-<div align="center">
-
-| ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-Advanced-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) | ![Bare Metal](https://img.shields.io/badge/Bare%20Metal-Expert-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) | ![Linux](https://img.shields.io/badge/Linux-Intermediate-00C2FF?style=flat-square&logo=linux&logoColor=white&labelColor=0B0F19) | ![GDB Debugging](https://img.shields.io/badge/GDB%20Debugging-Advanced-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) | ![Bootloaders](https://img.shields.io/badge/Bootloaders-Advanced-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) | ![JTAG/SWD](https://img.shields.io/badge/JTAG%2FSWD-Advanced-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) |
-|---|---|---|---|---|---|
-
-</div>
-
-### Development Tools
-<div align="center">
-
-| ![Git/GitHub](https://img.shields.io/badge/Git%2FGitHub-Advanced-00C2FF?style=flat-square&logo=github&logoColor=white&labelColor=0B0F19) | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Advanced-64FFDA?style=flat-square&logo=githubactions&logoColor=white&labelColor=0B0F19) | ![QEMU](https://img.shields.io/badge/QEMU-Advanced-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) | ![Renode](https://img.shields.io/badge/Renode-Proficient-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) | ![KiCAD](https://img.shields.io/badge/KiCAD-Proficient-00C2FF?style=flat-square&logo=kicad&logoColor=white&labelColor=0B0F19) | ![Oscilloscope](https://img.shields.io/badge/Oscilloscope-Proficient-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) |
-|---|---|---|---|---|---|
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-### 1️⃣ Dual-Slot OTA Bootloader with Rollback Protection
-<div align="center">
-
-**Repository: [`dual-slot-ota-bootloader`](https://github.com/SIDDUSPACE)**
-
-![STM32](https://img.shields.io/badge/STM32-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![Bare Metal](https://img.shields.io/badge/Bare%20Metal-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) ![Bootloader](https://img.shields.io/badge/Bootloader-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![Memory Management](https://img.shields.io/badge/Memory%20Mgmt-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19)
-
-**Technical Highlights:**
-- ✅ Atomic firmware updates with dual-slot architecture (A/B partitioning)
-- ✅ Rollback protection via CRC32 validation and version metadata
-- ✅ Zero-downtime deployment with minimal system interruption
-- ✅ Custom linker script for memory layout optimization
-- ✅ UART-based firmware transfer protocol with retry logic
-
-**Impact:** Reduced firmware deployment failures by 100% in testing; production-ready bootloader for IoT devices.
-
-</div>
-
----
-
-### 2️⃣ HardFault Crash Analyzer with Post-Mortem Debugging
-<div align="center">
-
-**Repository: [`hardFault-crash-analyzer`](https://github.com/SIDDUSPACE)**
-
-![ARM Cortex-M](https://img.shields.io/badge/ARM%20Cortex--M-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![GDB](https://img.shields.io/badge/GDB%20Debugging-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) ![Stack Trace](https://img.shields.io/badge/Stack%20Analysis-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![Symbolication](https://img.shields.io/badge/Symbolication-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19)
-
-**Technical Highlights:**
-- ✅ Real-time HardFault handler capturing register state and stack frame
-- ✅ Post-mortem crash symbolication using ELF debugging information
-- ✅ ISR latency profiling (<5ms latency requirement met)
-- ✅ Comprehensive stack trace reconstruction with variable inspection
-- ✅ Automated crash report generation for CI/CD pipelines
-
-**Impact:** Reduced firmware debugging time by 60%; enabled autonomous crash diagnostics in field-deployed devices.
-
-</div>
-
----
-
-### 3️⃣ Secure IoT Firmware Stack (mTLS + X.509)
-<div align="center">
-
-**Repository: [`secure-iot-firmware-stack`](https://github.com/SIDDUSPACE)**
-
-![mTLS](https://img.shields.io/badge/mTLS-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![X.509](https://img.shields.io/badge/X.509%20Certs-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) ![Cryptography](https://img.shields.io/badge/Cryptography-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![Hardware Security](https://img.shields.io/badge/Hardware%20Sec-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19)
-
-**Technical Highlights:**
-- ✅ Certificate-based authentication with X.509 validation
-- ✅ Encrypted TLS 1.2 payload transmission with ECDSA signatures
-- ✅ Hardware security module (HSM) integration for key storage
-- ✅ Firmware attestation protocol for device verification
-- ✅ Key rotation and revocation list (CRL) support
-
-**Impact:** Enterprise-grade security for IoT deployments; suitable for industrial and aerospace applications.
-
-</div>
-
----
-
-### 4️⃣ BLE Indoor Localization System (91% Accuracy)
-<div align="center">
-
-**Repository: [`ble-indoor-localization`](https://github.com/SIDDUSPACE)**
-
-![ESP32](https://img.shields.io/badge/ESP32-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![BLE](https://img.shields.io/badge/Bluetooth%20LE-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) ![Signal Processing](https://img.shields.io/badge/Signal%20Processing-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![Filtering](https://img.shields.io/badge/Kalman%20Filter-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19)
-
-**Technical Highlights:**
-- ✅ RSSI-based trilateration for zone detection and localization
-- ✅ 8-sample sliding window filter improving accuracy from 74% → 91%
-- ✅ Kalman filtering for variance reduction and noise elimination
-- ✅ Low-power BLE operation with configurable scan intervals
-- ✅ Real-time beacon scanning with multi-beacon prioritization
-
-**Impact:** Achieved 91% zone detection accuracy with minimal power consumption; suitable for wearable tracking and indoor navigation applications.
-
-</div>
-
----
-
-### 5️⃣ Battery Runtime Optimization Engine
-<div align="center">
-
-**Repository: [`battery-runtime-optimizer`](https://github.com/SIDDUSPACE)**
-
-![Power Management](https://img.shields.io/badge/Power%20Mgmt-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![DVFS](https://img.shields.io/badge/DVFS-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) ![Sleep Modes](https://img.shields.io/badge/Sleep%20Modes-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![Profiling](https://img.shields.io/badge/Current%20Profiling-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19)
-
-**Technical Highlights:**
-- ✅ Dynamic voltage and frequency scaling (DVFS) for power optimization
-- ✅ Intelligent sleep mode selection based on workload prediction
-- ✅ Current consumption profiling with high-resolution measurements
-- ✅ Wake-up latency optimization for real-time response
-- ✅ Battery life extension by 40-60% in production scenarios
-
-**Impact:** Extended device battery life; critical for battery-powered IoT and wearable applications.
-
-</div>
-
----
-
-### 6️⃣ STM32 Bare-Metal CLI System
-<div align="center">
-
-**Repository: [`stm32-bare-metal-cli`](https://github.com/SIDDUSPACE)**
-
-![STM32](https://img.shields.io/badge/STM32-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![Bare Metal](https://img.shields.io/badge/Bare%20Metal-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19) ![UART](https://img.shields.io/badge/UART%20Driver-00C2FF?style=flat-square&logoColor=white&labelColor=0B0F19) ![Linker Scripts](https://img.shields.io/badge/Custom%20Linker-64FFDA?style=flat-square&logoColor=white&labelColor=0B0F19)
-
-**Technical Highlights:**
-- ✅ Register-level peripheral control without abstraction layers
-- ✅ Custom linker script for precise memory layout and section mapping
-- ✅ Interactive UART-based debugging CLI for runtime control
-- ✅ GPIO, Timer, and ADC control through command interface
-- ✅ Boot sequence optimization for minimal startup time
-
-**Impact:** Educational and professional bare-metal development template; demonstrates firmware fundamentals and hardware abstraction principles.
-
-</div>
-
----
-
-## 📊 Firmware Skills Matrix
-
-<div align="center">
-
-```
-╔════════════════════════════════════════════════════╗
-║         FIRMWARE ENGINEERING COMPETENCIES          ║
-╠════════════════════════════════════════════════════╣
-║                                                    ║
-║  🔹 Bare-Metal Development (C)      [████████░░]  ║
-║  🔹 Real-Time Systems (RTOS)        [████████░░]  ║
-║  🔹 Bootloader Design & Optimization[████████░░]  ║
-║  🔹 Peripheral Driver Development   [████████░░]  ║
-║  🔹 Hardware Debugging (JTAG/SWD)   [████████░░]  ║
-║  🔹 Memory Optimization              [████████░░] ║
-║  🔹 Interrupt Service Routines (ISR)[████████░░]  ║
-║  🔹 BLE/Wireless Protocol Stack     [███████░░░]  ║
-║  🔹 Embedded Linux Development      [██████░░░░]  ║
-║  🔹 PCB Design (KiCAD)              [██████░░░░]  ║
-║  🔹 CAN/LIN Automotive Protocols    [█████░░░░░]  ║
-║  🔹 AUTOSAR & MCAL Architecture     [█████░░░░░]  ║
-║                                                    ║
-╚════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-## 🎓 Professional Experience
-
-### Climate Groomers (Internship)
-**Duration:** Multiple Internships | **Role:** Hardware Validation & Systems Programming
-
-<div align="center">
-
-```
-┌──────────────────────────────────────────────┐
-│  CORE RESPONSIBILITIES & ACHIEVEMENTS        │
-├──────────────────────────────────────────────┤
-│                                              │
-│  ✓ Firmware Testing & Validation            │
-│    - Developed test harnesses for firmware   │
-│    - Conducted hardware-in-the-loop testing  │
-│                                              │
-│  ✓ Linux Systems Programming                 │
-│    - Device driver development (char/block)  │
-│    - System call optimization                │
-│                                              │
-│  ✓ Hardware-Software Integration             │
-│    - Peripheral interfacing and debugging    │
-│    - Hardware timing validation              │
-│                                              │
-│  ✓ Embedded Systems Debugging                │
-│    - Post-mortem crash analysis              │
-│    - Memory profiling and optimization       │
-│                                              │
-│  ✓ Performance Optimization                  │
-│    - ISR latency reduction                   │
-│    - Memory footprint optimization           │
-│                                              │
-│  ✓ Technical Documentation                   │
-│    - Firmware architecture documentation     │
-│    - Hardware interface specifications       │
-│                                              │
-└──────────────────────────────────────────────┘
-```
-
-</div>
-
----
-
-## 📚 Education & Certifications
-
-<div align="center">
-
-| **Qualification** | **Institution** | **Year** | **Details** |
-|:---|:---|:---:|:---|
-| **B.E. Electronics & Communication Engineering** | Chennai Institute of Technology | 2026 | CGPA: 7.75/10 |
-| **Embedded Systems Coursework** | Academic | 2024-2026 | PIC16F877A, Microprocessors, Signal Processing |
-| **Real-Time Systems** | Academic & Project-based | 2024-2026 | FreeRTOS, Task Scheduling, Synchronization |
-
-</div>
-
----
-
-## 🎯 Currently Learning & Roadmap
-
-<div align="center">
-
-```
-╔════════════════════════════════════════════════════╗
-║        FIRMWARE ENGINEERING DEVELOPMENT ROADMAP    ║
-╠════════════════════════════════════════════════════╣
-║                                                    ║
-║  ✅ COMPLETED                                      ║
-║  • Bare-Metal Firmware Development                 ║
-║  • UART/SPI/I2C Peripheral Drivers                 ║
-║  • Bootloader Design with OTA Updates              ║
-║  • BLE & IoT Protocol Implementation               ║
-║  • GDB Debugging & Crash Analysis                  ║
-║                                                    ║
-║  🔄 IN PROGRESS                                    ║
-║  • Advanced RTOS Concepts (FreeRTOS)               ║
-║  • Embedded Linux & Device Tree                    ║
-║  • Advanced Bootloader Techniques                  ║
-║  • CAN/LIN Automotive Protocols                    ║
-║  • AUTOSAR & MCAL Framework Fundamentals           ║
-║                                                    ║
-║  📋 UPCOMING                                       ║
-║  • Yocto Project & Buildroot (Build Systems)       ║
-║  • UDS & Diagnostic Protocols (DoIP, DoCAN)        ║
-║  • FPGA Integration & Hardware Acceleration        ║
-║  • Multicore Embedded Systems Development          ║
-║  • Advanced Security (Secure Boot, TEE)            ║
-║  • Production Firmware Deployment Pipelines        ║
-║                                                    ║
-╚════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-## 🔍 Hardware Skills
-
-<div align="center">
-
-```
-┌──────────────────────────────────────────────────┐
-│         HARDWARE ENGINEERING & DEBUGGING         │
-├──────────────────────────────────────────────────┤
-│                                                  │
-│  🔌 PERIPHERAL INTERFACING                      │
-│  ✓ Sensor interfacing (Temperature, Pressure)   │
-│  ✓ Display drivers (LCD, OLED, E-ink)           │
-│  ✓ Motor control (DC, Servo, Stepper)           │
-│  ✓ Power management circuits                    │
-│                                                  │
-│  🔍 DEBUGGING & MEASUREMENT                     │
-│  ✓ Oscilloscope operation & signal analysis     │
-│  ✓ Logic analyzer usage for protocol debugging  │
-│  ✓ JTAG/SWD debugging interfaces                │
-│  ✓ Multimeter & current measurement             │
-│                                                 │
-│  🎨 HARDWARE DESIGN                             │
-│  ✓ PCB schematic design (KiCAD)                 │
-│  ✓ Component selection & datasheet analysis     │
-│  ✓ Power delivery network design                │
-│  ✓ Signal integrity & EMI considerations        │
-│                                                  │
-│  🔧 HARDWARE VALIDATION                         │
-│  ✓ Hardware-in-the-loop testing                 │
-│  ✓ Thermal analysis & reliability testing       │
-│  ✓ PCB assembly & soldering                     │
-│  ✓ Component integration verification           │
-│                                                  │
-└──────────────────────────────────────────────────┘
-```
-
-</div>
-
----
-
-## 📈 GitHub Statistics
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SIDDUSPACE&theme=nord&hide_border=true&bg_color=0B0F19&text_color=FFFFFF&title_color=00C2FF&icon_color=64FFDA&show_icons=true&count_private=true&card_width=400)](https://github.com/SIDDUSPACE)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SIDDUSPACE&theme=nord&hide_border=true&bg_color=0B0F19&text_color=FFFFFF&title_color=00C2FF&layout=compact&card_width=400)](https://github.com/SIDDUSPACE)
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SIDDUSPACE&theme=nord&hide_border=true&bg_color=0B0F19&color=00C2FF&line=64FFDA&point=FFFFFF&custom_title=Contribution%20Activity)](https://github.com/SIDDUSPACE)
-
-</div>
-
----
-
-## 🎯 Career Objective
-
-<div align="center">
-
-```
-╔════════════════════════════════════════════════════╗
-║            CAREER GOALS & POSITIONING              ║
-╠════════════════════════════════════════════════════╣
-║                                                    ║
-║  POSITION:  GET-Level / Early Career Firmware      ║
-║             Engineer or Junior Firmware Developer  ║
-║                                                    ║
-║  FOCUS:     • IoT & Connected Devices              ║
-║             • Aerospace & Avionics Communication   ║
-║             • Automotive Embedded Systems          ║
-║             • Industrial Embedded Platforms        ║
-║                                                    ║
-║  TARGET COMPANIES:                                 ║
-║  ✓ AMETEK Bengaluru (Test & Measurement)           ║
-║  ✓ Embedsense Solutions (IoT Firmware)             ║
-║  ✓ EDALL Systems (Embedded Systems)                ║
-║  ✓ Vishvasys Aerospace (Aerospace Systems)         ║
-║  ✓ Other India-based & Multinational Firms         ║
-║                                                    ║
-║  LOCATION:  Bengaluru • Remote • On-site           ║
-║                                                    ║
-║  ELIGIBILITY: ≤2 years experience required         ║
-║               No production RTOS mandatory         ║
-║               Early-career friendly roles          ║
-║                                                    ║
-╚════════════════════════════════════════════════════╝
-```
-
-**Seeking to transition from academic projects to production firmware development in IoT, aerospace, or automotive domains. Passionate about real-time systems, hardware-software co-design, and building robust embedded solutions.**
-
-</div>
-
----
-
-## 📞 Get In Touch
-
-<div align="center">
-
-| Platform     |                       Link                                  |
-|:------------:|:-----------------------------------------------------------:|
-| **GitHub**   |  [@SIDDUSPACE](https://github.com/SIDDUSPACE)               |
-| **Email**    |             `siddarth.engineer@gmail.com`                   |
-| **LinkedIn** |[Siddarth S](https://www.linkedin.com/in/siddarth-embedded/) |
-|**Portfolio** |[siddarth s](https://siddarth-portfolio-five.vercel.app/)    |
-
-### Always Open to Opportunities
-
-**Actively seeking embedded firmware engineering roles. Open to relocations and international opportunities.**
-
-</div>
-
----
-
-## 📄 Resume & Portfolio
-
-<div align="center">
-
-| Document | Status | Link |
-|:---|:---:|:---|
-| **Technical Resume** | Updated | [Download](https://siddarth-portfolio-five.vercel.app/resume.pdf) |
-| **Project Portfolio** | Active | [GitHub Profile](https://github.com/SIDDUSPACE) |
-| **Cover Letter** | Available | Contact via email |
-
-</div>
-
----
-
-<div align="center">
-
-### ⚙️ Firmware Engineering | 🔧 Hardware Integration | ⚡ Real-Time Systems | 🚀 IoT & Embedded
-
-**_"Building invisible layers between hardware and application—where precision meets performance."_**
-
-</div>
-
----
-
-<div align="center">
-
-```
-╔═══════════════════════════════════════════════════════╗
-║                                                       ║
-║          EMBEDDED FIRMWARE ENGINEER                   ║
-║                 SIDDARTH S                            ║
-║              github.com/SIDDUSPACE                    ║
-║                                                       ║
-║       Firmware Architecture • Real-Time Systems       ║
-║      Hardware-Software Integration • IoT Protocols    ║
-║                                                       ║
-╚═══════════════════════════════════════════════════════╝
-```
-
-**Last Updated:** June 2026 | **Status:** Actively Open to Opportunities
-
----
-
-</div>
+![Profile
+views](https://komarev.com/ghpvc/?username=SIDDUSPACE&style=flat&color=0B7285&label=PROFILE+VIEWS)
+:::👋 About Me
+I'm Siddarth S, an Electronics and Communication Engineering
+graduate (2026) focused on embedded systems, firmware development and
+Embedded Linux.
+
+I enjoy understanding how software interacts with hardware --- from
+microcontroller peripherals and communication protocols to firmware
+debugging, boot flows and Linux-based development environments.
+- 🔧 Building and experimenting with C/C++ firmware for
+  microcontroller platforms.
+- ⚙️ Exploring ARM Cortex-M, ESP32, STM32 and real-time embedded
+  concepts.
+- 🐧 Learning Embedded Linux workflows with QEMU, Buildroot and
+  Yocto.
+- 📡 Working with interfaces and protocols such as UART, SPI, I²C,
+  BLE and Wi-Fi.
+- 🧪 Practising debugging and validation with tools such as GDB and
+  Renode.
+- 🎯 Interested in early-career opportunities in Embedded Software,
+  Firmware and Embedded Linux.
+🧰 Technology Stack
+::: {align="center"}
+### Programming
+
+`<img src="https://skillicons.dev/icons?i=c,cpp,python,bash" alt="C, C++, Python and Bash" />`{=html}
+
+### Embedded Platforms & Systems
+
+`<img src="https://skillicons.dev/icons?i=arduino,linux,raspberrypi" alt="Arduino, Linux and Raspberry Pi" />`{=html}
+
+### Tools & Development
+
+`<img src="https://skillicons.dev/icons?i=git,github,vscode,cmake,docker" alt="Git, GitHub, VS Code, CMake and Docker" />`{=html}
+:::Embedded technologies: ESP32 · STM32 · ARM Cortex-M · Embedded C ·
+Bare-metal fundamentals · FreeRTOS concepts · Embedded Linux
+
+Interfaces & connectivity: UART · SPI · I²C · CAN fundamentals · BLE
+· Wi-Fi · MQTT
+
+Debugging & simulation: GDB · QEMU · Renode · Serial debugging
+
+Development environments: ESP-IDF · STM32CubeIDE · GCC · Linux
+The icons are a visual summary, not a proficiency ranking. See
+individual repositories for the technologies actually used in each
+project.
+
+🚀 Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>
+🧯 Firmware Crash Analyzer
+</h3>
+<a href="https://github.com/SIDDUSPACE/firmware-crash-analyzer">{=html}
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDDUSPACE&repo=firmware-crash-analyzer&theme=tokyonight&hide_border=true" alt="Firmware Crash Analyzer repository card"/>{=html}
+</a>{=html}
+<p>
+ARM Cortex-M fault-analysis project focused on capturing exception
+context and supporting post-mortem firmware debugging.
+</p>
+<p>
+<sub>{=html}C · ARM Cortex-M · GDB · Renode`</sub>`{=html}
+</p>
+</td>
+<td width="50%" valign="top">
+<h3>
+🔄 Dual-Slot OTA Bootloader
+</h3>
+<a href="https://github.com/SIDDUSPACE/dual-slot-ota-bootloader">{=html}
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDDUSPACE&repo=dual-slot-ota-bootloader&theme=tokyonight&hide_border=true" alt="Dual-Slot OTA Bootloader repository card"/>{=html}
+</a>{=html}
+<p>
+A/B firmware update flow on x86 bare-metal, including update validation
+and automatic rollback experiments.
+</p>
+<p>
+<sub>{=html}C · Bootloader · Firmware Update · Bare
+Metal`</sub>`{=html}
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>
+🔐 ESP32 Secure OTA
+</h3>
+<a href="https://github.com/SIDDUSPACE/esp32-secure-ota">{=html}
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDDUSPACE&repo=esp32-secure-ota&theme=tokyonight&hide_border=true" alt="ESP32 Secure OTA repository card"/>{=html}
+</a>{=html}
+<p>
+ESP32 firmware-update project exploring signed firmware, integrity
+checks and anti-rollback protection.
+</p>
+<p>
+<sub>{=html}ESP32 · ESP-IDF · C · Firmware Security`</sub>`{=html}
+</p>
+</td>
+<td width="50%" valign="top">
+<h3>
+📡 BLE Indoor Positioning
+</h3>
+<a href="https://github.com/SIDDUSPACE/BLE-Indoor-Positioning-ESP32">{=html}
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDDUSPACE&repo=BLE-Indoor-Positioning-ESP32&theme=tokyonight&hide_border=true" alt="BLE Indoor Positioning repository card"/>{=html}
+</a>{=html}
+<p>
+ESP32-based zone localization using BLE RSSI measurements, signal
+smoothing and Kalman filtering.
+</p>
+<p>
+<sub>{=html}ESP32 · BLE · RSSI · Kalman Filter`</sub>`{=html}
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>
+🛡️ Secure IoT Firmware & Device Authentication
+</h3>
+<a href="https://github.com/SIDDUSPACE/Secure-IoT-Firmware-Device-Auth">{=html}
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDDUSPACE&repo=Secure-IoT-Firmware-Device-Auth&theme=tokyonight&hide_border=true" alt="Secure IoT Firmware Device Authentication repository card"/>{=html}
+</a>{=html}
+<p>
+IoT device-security experiments covering secure boot concepts, firmware
+integrity and device authentication.
+</p>
+<p>
+<sub>{=html}ESP32 · QEMU · Secure Boot Concepts ·
+Authentication`</sub>`{=html}
+</p>
+</td>
+<td width="50%" valign="top">
+<h3>
+🐚 Mini Shell
+</h3>
+<a href="https://github.com/SIDDUSPACE/minishell">{=html}
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDDUSPACE&repo=minishell&theme=tokyonight&hide_border=true" alt="Mini Shell repository card"/>{=html}
+</a>{=html}
+<p>
+A Linux systems-programming project exploring shell behaviour and
+process-level operations.
+</p>
+<p>
+<sub>{=html}C · Linux · Processes · Systems Programming`</sub>`{=html}
+</p>
+</td>
+</tr>
+</table>
+➡️ Explore all
+repositories
+📊 GitHub at a Glance
+::: {align="center"}
+`<img height="165" src="https://github-readme-stats.vercel.app/api?username=SIDDUSPACE&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>`{=html}
+`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SIDDUSPACE&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages"/>`{=html}
+:::::: {align="center"}
+`<img width="72%" src="https://streak-stats.demolab.com?user=SIDDUSPACE&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>`{=html}
+:::📈 Contribution Activity
+::: {align="center"}
+`<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SIDDUSPACE&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph"/>`{=html}
+:::🎓 Education
+B.E. --- Electronics and Communication Engineering (ECE)
+Chennai Institute of Technology · 2026
+
+Diploma --- Electrical and Electronics Engineering (EEE)
+📚 Current Learning Focus
+  Area               Topics
+  Embedded C         Pointers, memory, bitwise operations, data structures
+Microcontrollers   ARM Cortex-M, STM32, ESP32, peripherals
+RTOS               Tasks, scheduling, queues, semaphores and synchronization
+Embedded Linux     Linux system programming, QEMU, Buildroot, Yocto
+Debugging          GDB, fault analysis, logs and simulation
+Connectivity       UART, SPI, I²C, BLE, Wi-Fi and MQTT
+🤝 Connect With Me
+I'm interested in connecting with embedded engineers, firmware
+developers and engineering teams working on real-world hardware-software
+products.
+::: {align="center"}
+`<a href="https://www.linkedin.com/in/siddarth-s-embedded/">`{=html}`<img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"/>`{=html}`</a>`{=html}
+`<a href="mailto:siddarth.engineer@gmail.com">`{=html}`<img src="https://img.shields.io/badge/Email-Siddarth-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Siddarth"/>`{=html}`</a>`{=html}
+`<a href="https://siddarth-portfolio-five.vercel.app/">`{=html}`<img src="https://img.shields.io/badge/Portfolio-View%20work-0B7285?style=for-the-badge&logo=vercel&logoColor=white" alt="View portfolio"/>`{=html}`</a>`{=html}
+:::::: {align="center"}
+### ⚡ Learn by building. Debug by understanding. Improve by testing.
+
+`<sub>`{=html}Thanks for visiting my GitHub profile.`</sub>`{=html}
+:::
